@@ -129,7 +129,7 @@ const characterInterface = new GraphQLInterfaceType({
       description: "All secrets about their past."
     }
   }),
-  resolveType: _ => humanType
+  resolveType: () => humanType
 });
 
 /**

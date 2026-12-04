@@ -1,5 +1,4 @@
 import Bluebird from "bluebird";
-// tslint:disable-next-line:no-implicit-dependencies
 import Handlebars from "handlebars";
 import request from "@cypress/request";
 

@@ -5,7 +5,6 @@ import projectPackage from "../test/empty.package.json";
 import schema from "../test/empty.schema.json";
 
 describe("pĺugins/navigation.directive#NavigationDirectives", () => {
-
   test("plugin return empty", () => {
     const plugin = new NavigationDirectives(
       {
@@ -16,11 +15,10 @@ describe("pĺugins/navigation.directive#NavigationDirectives", () => {
       {}
     );
 
-    assert.deepEqual(plugin.getNavigations("Query"), [])
-  })
+    assert.deepEqual(plugin.getNavigations("Query"), []);
+  });
 
   test("plugin return navigation", () => {
-
     const plugin = new NavigationDirectives(
       schema.data.__schema,
       projectPackage,

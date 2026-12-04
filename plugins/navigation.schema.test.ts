@@ -17,8 +17,8 @@ describe("pĺugins/navigation.directive#NavigationDirectives", () => {
       {}
     );
 
-    assert.deepEqual(plugin.getNavigations("Query"), [])
-  })
+    assert.deepEqual(plugin.getNavigations("Query"), []);
+  });
 
   test("plugin return navigation", () => {
     const plugin = new NavigationSchema(
@@ -28,7 +28,7 @@ describe("pĺugins/navigation.directive#NavigationDirectives", () => {
           "name": "Subscription",
           "description": "The subscription root of GitHub's GraphQL interface.",
           "kind": "OBJECT"
-        },
+        }
       },
       projectPackage,
       {}
@@ -45,13 +45,13 @@ describe("pĺugins/navigation.directive#NavigationDirectives", () => {
           {
             "href": "/mutation.doc.html",
             "isActive": false,
-            "text": "Mutation",
+            "text": "Mutation"
           },
           {
             "href": "/subscription.doc.html",
             "isActive": false,
             "text": "Subscription"
-          },
+          }
         ]
       }
     ]);

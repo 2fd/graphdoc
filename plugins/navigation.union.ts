@@ -6,8 +6,10 @@ import {
   UNION
 } from "../lib/utility";
 
-export default class NavigationScalars extends Plugin
-  implements PluginInterface {
+export default class NavigationScalars
+  extends Plugin
+  implements PluginInterface
+{
   getTypes(buildForType: string): NavigationItemInterface[] {
     return this.document.types
       .filter(type => type.kind === UNION)

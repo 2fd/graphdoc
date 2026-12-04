@@ -9,17 +9,21 @@ describe("pĺugins/navigation.directive#NavigationDirectives", () => {
     const plugin = new NavigationInputs(
       {
         ...schema.data.__schema,
-        types: [],
+        types: []
       },
       projectPackage,
       {}
     );
 
-    assert.deepEqual(plugin.getNavigations("Query"), [])
-  })
+    assert.deepEqual(plugin.getNavigations("Query"), []);
+  });
 
   test("plugin return navigation", () => {
-    const plugin = new NavigationInputs(schema.data.__schema, projectPackage, {});
+    const plugin = new NavigationInputs(
+      schema.data.__schema,
+      projectPackage,
+      {}
+    );
     assert.deepEqual(plugin.getNavigations("Query"), [
       {
         title: "Input Objects",

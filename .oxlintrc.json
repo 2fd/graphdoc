@@ -1,0 +1,73 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "categories": {
+    "correctness": "error"
+  },
+  "env": {
+    "node": true,
+    "es2020": true
+  },
+  "rules": {
+    "eslint/curly": "error",
+    "eslint/eqeqeq": [
+      "error",
+      "always",
+      {
+        "null": "ignore"
+      }
+    ],
+    "eslint/guard-for-in": "error",
+    "eslint/max-classes-per-file": ["error", 1],
+    "eslint/no-bitwise": "error",
+    "eslint/no-console": "error",
+    "eslint/no-duplicate-imports": "error",
+    "eslint/no-empty": "error",
+    "eslint/no-new-wrappers": "error",
+    "eslint/no-redeclare": "error",
+    "eslint/no-sequences": "error",
+    "eslint/no-shadow": "error",
+    "eslint/no-template-curly-in-string": "error",
+    "eslint/no-throw-literal": "error",
+    "eslint/no-var": "error",
+    "eslint/object-shorthand": "error",
+    "eslint/one-var": ["error", "never"],
+    "eslint/prefer-arrow-callback": "error",
+    "eslint/prefer-const": "error",
+    "eslint/prefer-object-spread": "error",
+    "eslint/radix": "error",
+    "eslint/sort-imports": [
+      "error",
+      {
+        "ignoreCase": true,
+        "ignoreDeclarationSort": true
+      }
+    ],
+    "typescript/array-type": [
+      "error",
+      {
+        "default": "array-simple"
+      }
+    ],
+    "typescript/consistent-type-assertions": [
+      "error",
+      {
+        "assertionStyle": "as",
+        "objectLiteralTypeAssertions": "never"
+      }
+    ],
+    "typescript/consistent-type-definitions": ["error", "interface"],
+    "typescript/dot-notation": "error",
+    "typescript/no-dynamic-delete": "error",
+    "typescript/no-empty-interface": "error",
+    "typescript/no-namespace": "error",
+    "typescript/no-unsafe-function-type": "error",
+    "typescript/prefer-for-of": "error",
+    "typescript/prefer-function-type": "error",
+    "typescript/unified-signatures": "error",
+    "typescript/no-var-requires": "error"
+  },
+  "options": {
+    "reportUnusedDisableDirectives": "error"
+  },
+  "ignorePatterns": ["template/", "plugins/**/assets/"]
+}

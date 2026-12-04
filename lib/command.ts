@@ -12,6 +12,7 @@ import fs from "fs";
 import glob from "glob";
 import { render } from "mustache";
 import path from "path";
+import graphdocPackageJSON from "../package.json";
 import { PluginInterface, Schema, TypeRef } from "./interface";
 import {
   httpSchemaLoader,
@@ -27,9 +28,6 @@ import {
   resolve,
   writeFile
 } from "./utility/fs";
-
-// tslint:disable-next-line:no-var-requires
-const graphdocPackageJSON = require(path.resolve(__dirname, "../package.json"));
 
 export interface IFlags {
   configFile: string;
@@ -128,9 +126,8 @@ export class GraphQLDocumentGenerator extends Command<IFlags, {}> {
       }
 
       // Load project info
-      const projectPackageJSON: IProjectPackage = await this.getProjectPackage(
-        input
-      );
+      const projectPackageJSON: IProjectPackage =
+        await this.getProjectPackage(input);
 
       // Load Schema
       const schema: Schema = await this.getSchema(projectPackageJSON);
@@ -223,12 +220,12 @@ export class GraphQLDocumentGenerator extends Command<IFlags, {}> {
     let packageJSON: any & { graphdoc: any };
 
     try {
-      packageJSON = require(path.resolve(input.flags.configFile));
-    } catch (err) {
+      packageJSON = module.require(path.resolve(input.flags.configFile));
+    } catch {
       packageJSON = {};
     }
 
-    packageJSON.graphdoc = { ...(packageJSON.graphdoc || {}), ...input.flags };
+    packageJSON.graphdoc = { ...packageJSON.graphdoc, ...input.flags };
 
     if (packageJSON.graphdoc.data) {
       const data = packageJSON.graphdoc.data;
@@ -263,7 +260,7 @@ export class GraphQLDocumentGenerator extends Command<IFlags, {}> {
   ): PluginInterface[] {
     return paths.map(p => {
       const absolutePaths = resolve(p);
-      const plugin = require(absolutePaths).default;
+      const plugin = module.require(absolutePaths).default;
 
       return typeof plugin === "function"
         ? // plugins as constructor

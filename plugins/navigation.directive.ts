@@ -1,8 +1,10 @@
 import { NavigationItemInterface, PluginInterface } from "../lib/interface";
 import { NavigationItem, NavigationSection, Plugin } from "../lib/utility";
 
-export default class NavigationDirectives extends Plugin
-  implements PluginInterface {
+export default class NavigationDirectives
+  extends Plugin
+  implements PluginInterface
+{
   getTypes(buildForType: string): NavigationItemInterface[] {
     return this.document.directives.map(
       directive =>

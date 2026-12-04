@@ -1,0 +1,17 @@
+{
+  "$schema": "./node_modules/oxfmt/configuration_schema.json",
+  "printWidth": 80,
+  "trailingComma": "none",
+  "arrowParens": "avoid",
+  "sortPackageJson": false,
+  "ignorePatterns": [
+    "README.md",
+    "README.handlebars",
+    "template/",
+    "plugins/**/assets/",
+    "plugins/**/*.css",
+    "test/*.json",
+    "test/*.graphql"
+  ],
+  "quoteProps": "preserve"
+}

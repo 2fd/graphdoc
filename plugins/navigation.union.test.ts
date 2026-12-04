@@ -9,17 +9,21 @@ describe("pĺugins/navigation.directive#NavigationDirectives", () => {
     const plugin = new NavigationUnion(
       {
         ...schema.data.__schema,
-        types: [],
+        types: []
       },
       projectPackage,
       {}
     );
 
-    assert.deepEqual(plugin.getNavigations("Query"), [])
-  })
+    assert.deepEqual(plugin.getNavigations("Query"), []);
+  });
 
   test("plugin return navigation", () => {
-    const plugin = new NavigationUnion(schema.data.__schema, projectPackage, {});
+    const plugin = new NavigationUnion(
+      schema.data.__schema,
+      projectPackage,
+      {}
+    );
     assert.deepEqual(plugin.getNavigations("Query"), [
       {
         title: "Unions",
@@ -27,23 +31,23 @@ describe("pĺugins/navigation.directive#NavigationDirectives", () => {
           {
             "href": "/issuetimelineitem.doc.html",
             "isActive": false,
-            "text": "IssueTimelineItem",
+            "text": "IssueTimelineItem"
           },
           {
             "href": "/projectcarditem.doc.html",
             "isActive": false,
-            "text": "ProjectCardItem",
+            "text": "ProjectCardItem"
           },
           {
             "href": "/reviewdismissalallowanceactor.doc.html",
             "isActive": false,
-            "text": "ReviewDismissalAllowanceActor",
+            "text": "ReviewDismissalAllowanceActor"
           },
           {
             "href": "/searchresultitem.doc.html",
             "isActive": false,
-            "text": "SearchResultItem",
-          },
+            "text": "SearchResultItem"
+          }
         ]
       }
     ]);

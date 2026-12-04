@@ -7,6 +7,9 @@
     "graphdoc": "./bin/graphdoc.js"
   },
   "scripts": {
+    "lint": "oxlint --deny-warnings",
+    "format": "oxfmt",
+    "format:check": "oxfmt --check",
     "compile": "tsc -p .",
     "declaration": "tsc -d -p tsconfig.json",
     "readme": "ts-node ./README.ts",
@@ -47,10 +50,9 @@
     "express": "^4.22.3",
     "express-graphql": "^0.12.0",
     "handlebars": "^4.7.10",
-    "prettier": "^1.18.2",
+    "oxfmt": "^0.81.0",
+    "oxlint": "^1.96.0",
     "ts-node": "^10.9.2",
-    "tslint": "^6.1.3",
-    "tslint-config-prettier": "^1.18.0",
     "typescript": "^4.9.5"
   },
   "dependencies": {
