@@ -1,13 +1,14 @@
+import assert from "node:assert";
+import { mock, test } from "node:test";
 import { Output } from './output'
 
-test(`lib/utility/output#Output`, () => {
+test(`lib/utility/output#Output`, t => {
   const m = {
-    log: jest.fn(),
-    error: jest.fn()
+    log: mock.fn(),
+    error: mock.fn()
   }
 
-  const exit = jest.fn()
-  Object.assign(process, { exit })
+  const exit = t.mock.method(process, "exit", (() => undefined) as any)
 
   const output = new Output(m, { verbose: false })
   output.ok('ref', 'value')
@@ -15,7 +16,7 @@ test(`lib/utility/output#Output`, () => {
   output.error('string message' as any)
   output.error({ message: 'error message', stack: 'error stack' } as any)
 
-  expect(m.log.mock.calls).toEqual([
+  assert.deepEqual(m.log.mock.calls.map(call => call.arguments), [
     [
       "%c ✓ %s: %c%s",
       "color:green",
@@ -24,7 +25,7 @@ test(`lib/utility/output#Output`, () => {
       "value",
     ]
   ])
-  expect(m.error.mock.calls).toEqual([
+  assert.deepEqual(m.error.mock.calls.map(call => call.arguments), [
     [
       "%c ✗ %s",
       "color:red",
@@ -42,20 +43,19 @@ test(`lib/utility/output#Output`, () => {
       "",
     ],
   ])
-  expect(exit.mock.calls).toEqual([
+  assert.deepEqual(exit.mock.calls.map(call => call.arguments), [
     [1],
     [1],
   ])
 })
 
-test(`lib/utility/output#Output (verbose)`, () => {
+test(`lib/utility/output#Output (verbose)`, t => {
   const m = {
-    log: jest.fn(),
-    error: jest.fn()
+    log: mock.fn(),
+    error: mock.fn()
   }
 
-  const exit = jest.fn()
-  Object.assign(process, { exit })
+  const exit = t.mock.method(process, "exit", (() => undefined) as any)
 
   const output = new Output(m, { verbose: true })
   output.ok('ref', 'value')
@@ -63,7 +63,7 @@ test(`lib/utility/output#Output (verbose)`, () => {
   output.error('string message' as any)
   output.error({ message: 'error message', stack: 'error stack' } as any)
 
-  expect(m.log.mock.calls).toEqual([
+  assert.deepEqual(m.log.mock.calls.map(call => call.arguments), [
     [
       "%c ✓ %s: %c%s",
       "color:green",
@@ -79,7 +79,7 @@ test(`lib/utility/output#Output (verbose)`, () => {
       "value",
     ],
   ])
-  expect(m.error.mock.calls).toEqual([
+  assert.deepEqual(m.error.mock.calls.map(call => call.arguments), [
     [
       "%c ✗ %s",
       "color:red",
@@ -108,7 +108,7 @@ test(`lib/utility/output#Output (verbose)`, () => {
     ],
   ])
 
-  expect(exit.mock.calls).toEqual([
+  assert.deepEqual(exit.mock.calls.map(call => call.arguments), [
     [1],
     [1],
   ])

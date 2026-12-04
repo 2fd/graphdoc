@@ -1,3 +1,5 @@
+import assert from "node:assert";
+import { describe, test } from "node:test";
 import projectPackage from "../test/empty.package.json";
 import NavigationInterfaces from "./navigation.interface";
 import schema from "../test/github.json";
@@ -13,7 +15,7 @@ describe("pĺugins/navigation.interface#NavigationInterfaces", () => {
       {}
     );
 
-    expect(plugin.getNavigations("Query")).toEqual([])
+    assert.deepEqual(plugin.getNavigations("Query"), [])
   });
 
   test("plugin return navigation", () => {
@@ -23,7 +25,7 @@ describe("pĺugins/navigation.interface#NavigationInterfaces", () => {
       {}
     );
 
-    expect(plugin.getNavigations("Query")).toEqual([
+    assert.deepEqual(plugin.getNavigations("Query"), [
       {
         title: "Interfaces",
         items: [

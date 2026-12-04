@@ -33,9 +33,7 @@ export abstract class Plugin {
     plugins: PluginInterface[],
     buildForType?: string
   ): Promise<NavigationSectionInterface[]> {
-    const navigationCollection = await Promise.all<
-      NavigationSectionInterface[]
-    >(
+    const navigationCollection = await Promise.all(
       plugins.map(plugin => {
         return plugin.getNavigations
           ? plugin.getNavigations(buildForType)
@@ -50,7 +48,7 @@ export abstract class Plugin {
     plugins: PluginInterface[],
     buildForType?: string
   ): Promise<DocumentSectionInterface[]> {
-    const navigationCollection = await Promise.all<DocumentSectionInterface[]>(
+    const navigationCollection = await Promise.all(
       plugins.map(plugin => {
         return plugin.getDocuments
           ? plugin.getDocuments(buildForType)
@@ -65,7 +63,7 @@ export abstract class Plugin {
     plugins: PluginInterface[],
     buildForType?: string
   ): Promise<string[]> {
-    const headerCollection = await Promise.all<string[]>(
+    const headerCollection = await Promise.all(
       plugins.map(plugin => {
         return plugin.getHeaders
           ? plugin.getHeaders(buildForType)
@@ -77,7 +75,7 @@ export abstract class Plugin {
   }
 
   static async collectAssets(plugins: PluginInterface[]): Promise<string[]> {
-    const assetCollection = await Promise.all<string[]>(
+    const assetCollection = await Promise.all(
       plugins.map(plugin => {
         return plugin.getAssets ? plugin.getAssets() : (null as any);
       })

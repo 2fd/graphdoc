@@ -10,7 +10,7 @@
     "skipLibCheck": true,
     "module": "commonjs",
     "lib": ["es5", "es2015", "es2015.core", "scripthost"],
-    "types": ["node", "jest"],
+    "types": ["node"],
     "strictNullChecks": true,
     "sourceMap": false
   },

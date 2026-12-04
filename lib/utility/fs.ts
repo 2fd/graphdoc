@@ -27,7 +27,9 @@ export function resolve(relative: string): string {
 /**
  * Execute fs.read as Promise
  */
-export const readFile = Bluebird.promisify<string, string, string>(fs.readFile);
+export const readFile = Bluebird.promisify<string, string, string>(
+  fs.readFile as any
+);
 export const writeFile = Bluebird.promisify<undefined, string, any>(
   (file: string, data: any, cb: (err: Error, result?: undefined) => void) =>
     fs.writeFile(file, data, cb)

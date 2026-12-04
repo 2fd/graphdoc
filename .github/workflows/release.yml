@@ -7,19 +7,17 @@ on:
 
 jobs:
   support:
-    runs-on: ubuntu-20.04
+    runs-on: ubuntu-latest
     strategy:
       matrix:
-        node-version: [6.x, 8.x, 10.x, 12.x]
+        node-version: [22.x, 24.x, 26.x]
 
     steps:
-      - uses: actions/checkout@v1
+      - uses: actions/checkout@v4
       - name: node.js ${{ matrix.node-version }}
-        uses: actions/setup-node@v1
+        uses: actions/setup-node@v4
         with:
           node-version: ${{ matrix.node-version }}
-      - name: updating npm
-        run: npm i -g npm
       - name: installing
         run: npm ci
       - name: testing
@@ -28,18 +26,18 @@ jobs:
           CI: true
 
   build:
-    runs-on: ubuntu-20.04
+    runs-on: ubuntu-latest
 
     steps:
-      - uses: actions/checkout@v1
-      - name: node.js 14
-        uses: actions/setup-node@v1
+      - uses: actions/checkout@v4
+      - name: node.js 24
+        uses: actions/setup-node@v4
         with:
-          node-version: 14
+          node-version: 24
       - name: installing
         run: npm ci
       - name: testing
-        run: npm test -- --coverage
+        run: npm run coverage
         env:
           CI: true
       - name: coveralls
