@@ -16,8 +16,7 @@
     "doc.scaphold": "node bin/graphdoc.js -c example.scaphold.json -f -v",
     "doc.starwars": "node bin/graphdoc.js -c example.starWars.json -f -v",
     "doc.starwars-js": "node bin/graphdoc.js -c example.starWars-js.json -f -v",
-    "test": "npm run compile && node --test lib/*/*.test.js plugins/*.test.js",
-    "coverage": "tsc -p . --sourceMap && mkdir -p coverage && node --enable-source-maps --test --experimental-test-coverage --test-reporter=spec --test-reporter-destination=stdout --test-reporter=lcov --test-reporter-destination=coverage/lcov.info lib/*/*.test.js plugins/*.test.js"
+    "test": "npm run compile && node --test lib/*/*.test.js plugins/*.test.js"
   },
   "repository": {
     "type": "git",
