@@ -1,23 +1,25 @@
+import assert from "node:assert";
+import { describe, test } from "node:test";
 import { slugTemplate, createData } from './template'
 
 test('lib/utility/template#slugTemplate', () => {
   const slug = slugTemplate()
-  expect(typeof slug).toBe('function')
-  expect(slug('{{RAW TEXT}}', (value: string) => value)).toBe('raw-text')
+  assert.strictEqual(typeof slug, 'function')
+  assert.strictEqual(slug('{{RAW TEXT}}', (value: string) => value), 'raw-text')
 })
 
 describe('lib/utility/template#createData', () => {
   // test(`default data`, async () => {
   //   const data = await createData({}, {}, [])
-  //   expect(data).toHaveProperty('description', '')
-  //   expect(data).toHaveProperty('documents', [])
-  //   expect(data).toHaveProperty('graphdocPackage', {})
-  //   expect(data).toHaveProperty('headers', '')
-  //   expect(data).toHaveProperty('navigations', [])
-  //   expect(data).toHaveProperty('projectPackage', {})
+  //   assert.strictEqual(data.description, '')
+  //   assert.strictEqual(data.documents, [])
+  //   assert.strictEqual(data.graphdocPackage, {})
+  //   assert.strictEqual(data.headers, '')
+  //   assert.strictEqual(data.navigations, [])
+  //   assert.strictEqual(data.projectPackage, {})
   //   expect(data).toHaveProperty('slug')
-  //   expect(data).toHaveProperty('title', "Graphql schema documentation")
-  //   expect(data).toHaveProperty('type', undefined)
+  //   assert.strictEqual(data.title, "Graphql schema documentation")
+  //   assert.strictEqual(data.type, undefined)
   // })
 
   test(`prop "title"`, async () => {
@@ -40,9 +42,9 @@ describe('lib/utility/template#createData', () => {
       ofType: null
     })
 
-    expect(defaultTitle).toHaveProperty('title', "Graphql schema documentation")
-    expect(configTitle).toHaveProperty('title', "Package title")
-    expect(typeTitle).toHaveProperty('title', "Type title")
+    assert.strictEqual(defaultTitle.title, "Graphql schema documentation")
+    assert.strictEqual(configTitle.title, "Package title")
+    assert.strictEqual(typeTitle.title, "Type title")
   })
 
   test(`prop "description"`, async () => {
@@ -67,8 +69,8 @@ describe('lib/utility/template#createData', () => {
       ofType: null
     })
 
-    expect(defaultDescription).toHaveProperty('description', "")
-    expect(configDescription).toHaveProperty('description', "<p>Package description</p>\n")
-    expect(typeDescription).toHaveProperty('description', "<p>Type description</p>\n")
+    assert.strictEqual(defaultDescription.description, "")
+    assert.strictEqual(configDescription.description, "<p>Package description</p>\n")
+    assert.strictEqual(typeDescription.description, "<p>Type description</p>\n")
   })
 })

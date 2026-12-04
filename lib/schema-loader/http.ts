@@ -1,5 +1,5 @@
 import Bluebird from "bluebird";
-import request from "request";
+import request from "@cypress/request";
 import {
   ApolloIntrospection,
   GraphQLIntrospection,

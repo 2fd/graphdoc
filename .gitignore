@@ -44,6 +44,7 @@ jspm_packages
 !plugins/**/assets/*.js
 *.js.map
 *.d.ts
+!lib/types/*.d.ts
 gh-pages
 build/*
 /.idea

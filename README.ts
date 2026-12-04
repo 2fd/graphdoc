@@ -1,7 +1,7 @@
 import Bluebird from "bluebird";
 // tslint:disable-next-line:no-implicit-dependencies
 import Handlebars from "handlebars";
-import request from "request";
+import request from "@cypress/request";
 
 import { readFile, writeFile } from "./lib/utility/fs";
 

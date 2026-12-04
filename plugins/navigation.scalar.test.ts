@@ -1,3 +1,5 @@
+import assert from "node:assert";
+import { describe, test } from "node:test";
 import projectPackage from "../test/empty.package.json";
 import NavigationScalar from "./navigation.object";
 import schema from "../test/empty.schema.json";
@@ -13,12 +15,12 @@ describe("pĺugins/navigation.directive#NavigationDirectives", () => {
       {}
     );
 
-    expect(plugin.getNavigations("Query")).toEqual([])
+    assert.deepEqual(plugin.getNavigations("Query"), [])
   })
 
   test("plugin return navigation", () => {
     const plugin = new NavigationScalar(schema.data.__schema, projectPackage, {});
-    expect(plugin.getNavigations("Query")).toEqual([
+    assert.deepEqual(plugin.getNavigations("Query"), [
       {
         title: "Objects",
         items: [
