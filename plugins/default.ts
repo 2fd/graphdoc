@@ -16,8 +16,10 @@ import NavigationScalar from "./navigation.scalar";
 import NavigationSchema from "./navigation.schema";
 import NavigationUnion from "./navigation.union";
 
-export default class NavigationDirectives extends Plugin
-  implements PluginInterface {
+export default class NavigationDirectives
+  extends Plugin
+  implements PluginInterface
+{
   plugins: PluginInterface[];
 
   constructor(document: Schema, graphdocPackage: any, projectPackage: any) {

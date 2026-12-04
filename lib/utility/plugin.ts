@@ -1,3 +1,4 @@
+/* oxlint-disable max-classes-per-file -- small value classes that implement the plugin interfaces */
 import url from "url";
 import {
   DeepTypeRef,
@@ -131,9 +132,8 @@ export abstract class Plugin {
     }
 
     if (document.subscriptionType) {
-      this.subscriptionType = this.typeMap[
-        document.subscriptionType.name || ""
-      ];
+      this.subscriptionType =
+        this.typeMap[document.subscriptionType.name || ""];
     }
   }
 
@@ -148,15 +148,16 @@ export abstract class Plugin {
 /**
  * NavigationSectionInterface short implementation
  */
-// tslint:disable-next-line:max-classes-per-file
 export class NavigationSection implements NavigationSectionInterface {
-  constructor(public title: string, public items: NavigationItem[] = []) {}
+  constructor(
+    public title: string,
+    public items: NavigationItem[] = []
+  ) {}
 }
 
 /**
  * NavigationItemInterface short implementation
  */
-// tslint:disable-next-line:max-classes-per-file
 export class NavigationItem implements NavigationItemInterface {
   constructor(
     public text: string,
@@ -168,9 +169,11 @@ export class NavigationItem implements NavigationItemInterface {
 /**
  * DocumentSectionInterface short implementation
  */
-// tslint:disable-next-line:max-classes-per-file
 export class DocumentSection implements DocumentSectionInterface {
-  constructor(public title: string, public description: string) {}
+  constructor(
+    public title: string,
+    public description: string
+  ) {}
 }
 
 function priorityType(type: SchemaType): number {

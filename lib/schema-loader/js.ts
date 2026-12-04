@@ -16,7 +16,7 @@ export const jsSchemaLoader: SchemaLoader = async (
   options: IJsSchemaLoaderOptions
 ) => {
   const schemaPath = resolve(options.schemaFile);
-  let schemaModule = require(schemaPath);
+  let schemaModule = module.require(schemaPath);
   let schema: string;
 
   // check if exist default in module

@@ -5,7 +5,10 @@ export interface IOutputOptions {
 }
 
 export class Output {
-  constructor(public out: OutputInterface, public options: IOutputOptions) {}
+  constructor(
+    public out: OutputInterface,
+    public options: IOutputOptions
+  ) {}
 
   ok(ref: string, value: string) {
     this.out.log("%c ✓ %s: %c%s", "color:green", ref, "color:grey", value);

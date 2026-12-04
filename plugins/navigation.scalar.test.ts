@@ -9,17 +9,21 @@ describe("pĺugins/navigation.directive#NavigationDirectives", () => {
     const plugin = new NavigationScalar(
       {
         ...schema.data.__schema,
-        types: [],
+        types: []
       },
       projectPackage,
       {}
     );
 
-    assert.deepEqual(plugin.getNavigations("Query"), [])
-  })
+    assert.deepEqual(plugin.getNavigations("Query"), []);
+  });
 
   test("plugin return navigation", () => {
-    const plugin = new NavigationScalar(schema.data.__schema, projectPackage, {});
+    const plugin = new NavigationScalar(
+      schema.data.__schema,
+      projectPackage,
+      {}
+    );
     assert.deepEqual(plugin.getNavigations("Query"), [
       {
         title: "Objects",
@@ -27,33 +31,33 @@ describe("pĺugins/navigation.directive#NavigationDirectives", () => {
           {
             "href": "/directive.spec.html",
             "isActive": false,
-            "text": "__Directive",
+            "text": "__Directive"
           },
           {
             "href": "/enumvalue.spec.html",
             "isActive": false,
-            "text": "__EnumValue",
+            "text": "__EnumValue"
           },
           {
             "href": "/field.spec.html",
             "isActive": false,
-            "text": "__Field",
+            "text": "__Field"
           },
           {
             "href": "/inputvalue.spec.html",
             "isActive": false,
-            "text": "__InputValue",
+            "text": "__InputValue"
           },
           {
             "href": "/schema.spec.html",
             "isActive": false,
-            "text": "__Schema",
+            "text": "__Schema"
           },
           {
             "href": "/type.spec.html",
             "isActive": false,
-            "text": "__Type",
-          },
+            "text": "__Type"
+          }
         ]
       }
     ]);

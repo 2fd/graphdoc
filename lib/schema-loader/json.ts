@@ -16,7 +16,7 @@ export const jsonSchemaLoader: SchemaLoader = (
 ) => {
   try {
     const schemaPath = resolve(options.schemaFile);
-    const introspection: Introspection = require(schemaPath);
+    const introspection: Introspection = module.require(schemaPath);
     const schema: Schema =
       (introspection as ApolloIntrospection).__schema ||
       (introspection as GraphQLIntrospection).data.__schema;

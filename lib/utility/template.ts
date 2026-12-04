@@ -35,18 +35,19 @@ export async function createData(
   type?: TypeRef
 ): Promise<ITemplateData> {
   const name = (type && type.name) || "";
-  const [headers, navigations, documents]: [
-    Headers,
-    Navs,
-    Docs
-  ] = await Promise.all([
-    Plugin.collectHeaders(plugins, name),
-    Plugin.collectNavigations(plugins, name),
-    Plugin.collectDocuments(plugins, name)
-  ]);
+  const [headers, navigations, documents]: [Headers, Navs, Docs] =
+    await Promise.all([
+      Plugin.collectHeaders(plugins, name),
+      Plugin.collectNavigations(plugins, name),
+      Plugin.collectDocuments(plugins, name)
+    ]);
 
   const title =
-    name || (projectPackage && projectPackage.graphdoc && projectPackage.graphdoc.title) || "Graphql schema documentation";
+    name ||
+    (projectPackage &&
+      projectPackage.graphdoc &&
+      projectPackage.graphdoc.title) ||
+    "Graphql schema documentation";
 
   const description = type
     ? marked(type.description || "")

@@ -7,6 +7,9 @@
     "graphdoc": "./bin/graphdoc.js"
   },
   "scripts": {
+    "lint": "oxlint --deny-warnings",
+    "format": "oxfmt",
+    "format:check": "oxfmt --check",
     "compile": "tsc -p .",
     "declaration": "tsc -d -p tsconfig.json",
     "readme": "ts-node ./README.ts",
@@ -29,7 +32,7 @@
   "author": "Fede Ramirez <i@2fd.me>",
   "license": "MIT",
   "engines": {
-    "node": ">=16"
+    "node": ">=6"
   },
   "bugs": {
     "url": "https://github.com/2fd/graphdoc/issues"
@@ -47,17 +50,16 @@
     "express": "^4.22.3",
     "express-graphql": "^0.12.0",
     "handlebars": "^4.7.10",
-    "prettier": "^1.18.2",
+    "oxfmt": "^0.81.0",
+    "oxlint": "^1.96.0",
     "ts-node": "^10.9.2",
-    "tslint": "^6.1.3",
-    "tslint-config-prettier": "^1.18.0",
     "typescript": "^4.9.5"
   },
   "dependencies": {
     "@2fd/command": "^1.1.3",
-    "@cypress/request": "^4.0.1",
+    "@cypress/request": "3.0.5",
     "bluebird": "^3.7.2",
-    "fs-extra": "^9.1.0",
+    "fs-extra": "^8.1.0",
     "glob": "^7.2.3",
     "graphql": "^15.11.0",
     "marked": "^4.3.0",

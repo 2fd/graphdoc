@@ -9,13 +9,13 @@ describe("pĺugins/navigation.interface#NavigationInterfaces", () => {
     const plugin = new NavigationInterfaces(
       {
         ...schema.data.__schema,
-        types: [],
+        types: []
       },
       projectPackage,
       {}
     );
 
-    assert.deepEqual(plugin.getNavigations("Query"), [])
+    assert.deepEqual(plugin.getNavigations("Query"), []);
   });
 
   test("plugin return navigation", () => {
@@ -32,78 +32,78 @@ describe("pĺugins/navigation.interface#NavigationInterfaces", () => {
           {
             "href": "/author.doc.html",
             "isActive": false,
-            "text": "Author",
+            "text": "Author"
           },
           {
             "href": "/comment.doc.html",
             "isActive": false,
-            "text": "Comment",
+            "text": "Comment"
           },
           {
             "href": "/gitobject.doc.html",
             "isActive": false,
-            "text": "GitObject",
+            "text": "GitObject"
           },
           {
             "href": "/gitsignature.doc.html",
             "isActive": false,
-            "text": "GitSignature",
+            "text": "GitSignature"
           },
           {
             "href": "/issueevent.doc.html",
             "isActive": false,
-            "text": "IssueEvent",
+            "text": "IssueEvent"
           },
           {
             "href": "/issueish.doc.html",
             "isActive": false,
-            "text": "Issueish",
+            "text": "Issueish"
           },
           {
             "href": "/node.doc.html",
             "isActive": false,
-            "text": "Node",
+            "text": "Node"
           },
           {
             "href": "/projectowner.doc.html",
             "isActive": false,
-            "text": "ProjectOwner",
+            "text": "ProjectOwner"
           },
           {
             "href": "/reactable.doc.html",
             "isActive": false,
-            "text": "Reactable",
+            "text": "Reactable"
           },
           {
             "href": "/repositoryinfo.doc.html",
             "isActive": false,
-            "text": "RepositoryInfo",
+            "text": "RepositoryInfo"
           },
           {
             "href": "/repositorynode.doc.html",
             "isActive": false,
-            "text": "RepositoryNode",
+            "text": "RepositoryNode"
           },
           {
             "href": "/repositoryowner.doc.html",
             "isActive": false,
-            "text": "RepositoryOwner",
+            "text": "RepositoryOwner"
           },
           {
             "href": "/subscribable.doc.html",
             "isActive": false,
-            "text": "Subscribable",
+            "text": "Subscribable"
           },
           {
             "href": "/timeline.doc.html",
             "isActive": false,
-            "text": "Timeline",
+            "text": "Timeline"
           },
           {
             "href": "/uniformresourcelocatable.doc.html",
             "isActive": false,
-            "text": "UniformResourceLocatable",
-          },
+            "text": "UniformResourceLocatable"
+          }
         ]
       }
     ]);

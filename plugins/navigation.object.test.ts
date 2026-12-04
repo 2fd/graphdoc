@@ -9,17 +9,21 @@ describe("pĺugins/navigation.directive#NavigationDirectives", () => {
     const plugin = new NavigationObject(
       {
         ...schema.data.__schema,
-        types: [],
+        types: []
       },
       projectPackage,
       {}
     );
 
-    assert.deepEqual(plugin.getNavigations("Query"), [])
-  })
+    assert.deepEqual(plugin.getNavigations("Query"), []);
+  });
 
   test("plugin return navigation", () => {
-    const plugin = new NavigationObject(schema.data.__schema, projectPackage, {});
+    const plugin = new NavigationObject(
+      schema.data.__schema,
+      projectPackage,
+      {}
+    );
     assert.deepEqual(plugin.getNavigations("Query"), [
       {
         title: "Objects",
@@ -27,843 +31,843 @@ describe("pĺugins/navigation.directive#NavigationDirectives", () => {
           {
             "href": "/addcommentpayload.doc.html",
             "isActive": false,
-            "text": "AddCommentPayload",
+            "text": "AddCommentPayload"
           },
           {
             "href": "/addprojectcardpayload.doc.html",
             "isActive": false,
-            "text": "AddProjectCardPayload",
+            "text": "AddProjectCardPayload"
           },
           {
             "href": "/addprojectcolumnpayload.doc.html",
             "isActive": false,
-            "text": "AddProjectColumnPayload",
+            "text": "AddProjectColumnPayload"
           },
           {
             "href": "/addpullrequestreviewcommentpayload.doc.html",
             "isActive": false,
-            "text": "AddPullRequestReviewCommentPayload",
+            "text": "AddPullRequestReviewCommentPayload"
           },
           {
             "href": "/addpullrequestreviewpayload.doc.html",
             "isActive": false,
-            "text": "AddPullRequestReviewPayload",
+            "text": "AddPullRequestReviewPayload"
           },
           {
             "href": "/addreactionpayload.doc.html",
             "isActive": false,
-            "text": "AddReactionPayload",
+            "text": "AddReactionPayload"
           },
           {
             "href": "/assignedevent.doc.html",
             "isActive": false,
-            "text": "AssignedEvent",
+            "text": "AssignedEvent"
           },
           {
             "href": "/baserefforcepushedevent.doc.html",
             "isActive": false,
-            "text": "BaseRefForcePushedEvent",
+            "text": "BaseRefForcePushedEvent"
           },
           {
             "href": "/blame.doc.html",
             "isActive": false,
-            "text": "Blame",
+            "text": "Blame"
           },
           {
             "href": "/blamerange.doc.html",
             "isActive": false,
-            "text": "BlameRange",
+            "text": "BlameRange"
           },
           {
             "href": "/blob.doc.html",
             "isActive": false,
-            "text": "Blob",
+            "text": "Blob"
           },
           {
             "href": "/bot.doc.html",
             "isActive": false,
-            "text": "Bot",
+            "text": "Bot"
           },
           {
             "href": "/closedevent.doc.html",
             "isActive": false,
-            "text": "ClosedEvent",
+            "text": "ClosedEvent"
           },
           {
             "href": "/commit.doc.html",
             "isActive": false,
-            "text": "Commit",
+            "text": "Commit"
           },
           {
             "href": "/commitcomment.doc.html",
             "isActive": false,
-            "text": "CommitComment",
+            "text": "CommitComment"
           },
           {
             "href": "/commitcommentconnection.doc.html",
             "isActive": false,
-            "text": "CommitCommentConnection",
+            "text": "CommitCommentConnection"
           },
           {
             "href": "/commitcommentedge.doc.html",
             "isActive": false,
-            "text": "CommitCommentEdge",
+            "text": "CommitCommentEdge"
           },
           {
             "href": "/commitconnection.doc.html",
             "isActive": false,
-            "text": "CommitConnection",
+            "text": "CommitConnection"
           },
           {
             "href": "/commitedge.doc.html",
             "isActive": false,
-            "text": "CommitEdge",
+            "text": "CommitEdge"
           },
           {
             "href": "/commithistoryconnection.doc.html",
             "isActive": false,
-            "text": "CommitHistoryConnection",
+            "text": "CommitHistoryConnection"
           },
           {
             "href": "/createprojectpayload.doc.html",
             "isActive": false,
-            "text": "CreateProjectPayload",
+            "text": "CreateProjectPayload"
           },
           {
             "href": "/deleteprojectcardpayload.doc.html",
             "isActive": false,
-            "text": "DeleteProjectCardPayload",
+            "text": "DeleteProjectCardPayload"
           },
           {
             "href": "/deleteprojectcolumnpayload.doc.html",
             "isActive": false,
-            "text": "DeleteProjectColumnPayload",
+            "text": "DeleteProjectColumnPayload"
           },
           {
             "href": "/deleteprojectpayload.doc.html",
             "isActive": false,
-            "text": "DeleteProjectPayload",
+            "text": "DeleteProjectPayload"
           },
           {
             "href": "/deletepullrequestreviewpayload.doc.html",
             "isActive": false,
-            "text": "DeletePullRequestReviewPayload",
+            "text": "DeletePullRequestReviewPayload"
           },
           {
             "href": "/demilestonedevent.doc.html",
             "isActive": false,
-            "text": "DemilestonedEvent",
+            "text": "DemilestonedEvent"
           },
           {
             "href": "/deployedevent.doc.html",
             "isActive": false,
-            "text": "DeployedEvent",
+            "text": "DeployedEvent"
           },
           {
             "href": "/deployment.doc.html",
             "isActive": false,
-            "text": "Deployment",
+            "text": "Deployment"
           },
           {
             "href": "/deploymentstatus.doc.html",
             "isActive": false,
-            "text": "DeploymentStatus",
+            "text": "DeploymentStatus"
           },
           {
             "href": "/deploymentstatusconnection.doc.html",
             "isActive": false,
-            "text": "DeploymentStatusConnection",
+            "text": "DeploymentStatusConnection"
           },
           {
             "href": "/deploymentstatusedge.doc.html",
             "isActive": false,
-            "text": "DeploymentStatusEdge",
+            "text": "DeploymentStatusEdge"
           },
           {
             "href": "/dismisspullrequestreviewpayload.doc.html",
             "isActive": false,
-            "text": "DismissPullRequestReviewPayload",
+            "text": "DismissPullRequestReviewPayload"
           },
           {
             "href": "/followerconnection.doc.html",
             "isActive": false,
-            "text": "FollowerConnection",
+            "text": "FollowerConnection"
           },
           {
             "href": "/followingconnection.doc.html",
             "isActive": false,
-            "text": "FollowingConnection",
+            "text": "FollowingConnection"
           },
           {
             "href": "/gist.doc.html",
             "isActive": false,
-            "text": "Gist",
+            "text": "Gist"
           },
           {
             "href": "/gistcomment.doc.html",
             "isActive": false,
-            "text": "GistComment",
+            "text": "GistComment"
           },
           {
             "href": "/gistconnection.doc.html",
             "isActive": false,
-            "text": "GistConnection",
+            "text": "GistConnection"
           },
           {
             "href": "/gistedge.doc.html",
             "isActive": false,
-            "text": "GistEdge",
+            "text": "GistEdge"
           },
           {
             "href": "/gitactor.doc.html",
             "isActive": false,
-            "text": "GitActor",
+            "text": "GitActor"
           },
           {
             "href": "/gpgsignature.doc.html",
             "isActive": false,
-            "text": "GpgSignature",
+            "text": "GpgSignature"
           },
           {
             "href": "/headrefdeletedevent.doc.html",
             "isActive": false,
-            "text": "HeadRefDeletedEvent",
+            "text": "HeadRefDeletedEvent"
           },
           {
             "href": "/headrefforcepushedevent.doc.html",
             "isActive": false,
-            "text": "HeadRefForcePushedEvent",
+            "text": "HeadRefForcePushedEvent"
           },
           {
             "href": "/headrefrestoredevent.doc.html",
             "isActive": false,
-            "text": "HeadRefRestoredEvent",
+            "text": "HeadRefRestoredEvent"
           },
           {
             "href": "/issue.doc.html",
             "isActive": false,
-            "text": "Issue",
+            "text": "Issue"
           },
           {
             "href": "/issuecomment.doc.html",
             "isActive": false,
-            "text": "IssueComment",
+            "text": "IssueComment"
           },
           {
             "href": "/issuecommentconnection.doc.html",
             "isActive": false,
-            "text": "IssueCommentConnection",
+            "text": "IssueCommentConnection"
           },
           {
             "href": "/issuecommentedge.doc.html",
             "isActive": false,
-            "text": "IssueCommentEdge",
+            "text": "IssueCommentEdge"
           },
           {
             "href": "/issueconnection.doc.html",
             "isActive": false,
-            "text": "IssueConnection",
+            "text": "IssueConnection"
           },
           {
             "href": "/issueedge.doc.html",
             "isActive": false,
-            "text": "IssueEdge",
+            "text": "IssueEdge"
           },
           {
             "href": "/issuetimelineconnection.doc.html",
             "isActive": false,
-            "text": "IssueTimelineConnection",
+            "text": "IssueTimelineConnection"
           },
           {
             "href": "/issuetimelineitemedge.doc.html",
             "isActive": false,
-            "text": "IssueTimelineItemEdge",
+            "text": "IssueTimelineItemEdge"
           },
           {
             "href": "/label.doc.html",
             "isActive": false,
-            "text": "Label",
+            "text": "Label"
           },
           {
             "href": "/labelconnection.doc.html",
             "isActive": false,
-            "text": "LabelConnection",
+            "text": "LabelConnection"
           },
           {
             "href": "/labeledevent.doc.html",
             "isActive": false,
-            "text": "LabeledEvent",
+            "text": "LabeledEvent"
           },
           {
             "href": "/labeledge.doc.html",
             "isActive": false,
-            "text": "LabelEdge",
+            "text": "LabelEdge"
           },
           {
             "href": "/language.doc.html",
             "isActive": false,
-            "text": "Language",
+            "text": "Language"
           },
           {
             "href": "/languageconnection.doc.html",
             "isActive": false,
-            "text": "LanguageConnection",
+            "text": "LanguageConnection"
           },
           {
             "href": "/languageedge.doc.html",
             "isActive": false,
-            "text": "LanguageEdge",
+            "text": "LanguageEdge"
           },
           {
             "href": "/lockedevent.doc.html",
             "isActive": false,
-            "text": "LockedEvent",
+            "text": "LockedEvent"
           },
           {
             "href": "/mentionedevent.doc.html",
             "isActive": false,
-            "text": "MentionedEvent",
+            "text": "MentionedEvent"
           },
           {
             "href": "/mergedevent.doc.html",
             "isActive": false,
-            "text": "MergedEvent",
+            "text": "MergedEvent"
           },
           {
             "href": "/milestone.doc.html",
             "isActive": false,
-            "text": "Milestone",
+            "text": "Milestone"
           },
           {
             "href": "/milestoneconnection.doc.html",
             "isActive": false,
-            "text": "MilestoneConnection",
+            "text": "MilestoneConnection"
           },
           {
             "href": "/milestonedevent.doc.html",
             "isActive": false,
-            "text": "MilestonedEvent",
+            "text": "MilestonedEvent"
           },
           {
             "href": "/milestoneedge.doc.html",
             "isActive": false,
-            "text": "MilestoneEdge",
+            "text": "MilestoneEdge"
           },
           {
             "href": "/moveprojectcardpayload.doc.html",
             "isActive": false,
-            "text": "MoveProjectCardPayload",
+            "text": "MoveProjectCardPayload"
           },
           {
             "href": "/moveprojectcolumnpayload.doc.html",
             "isActive": false,
-            "text": "MoveProjectColumnPayload",
+            "text": "MoveProjectColumnPayload"
           },
           {
             "href": "/organization.doc.html",
             "isActive": false,
-            "text": "Organization",
+            "text": "Organization"
           },
           {
             "href": "/organizationconnection.doc.html",
             "isActive": false,
-            "text": "OrganizationConnection",
+            "text": "OrganizationConnection"
           },
           {
             "href": "/organizationedge.doc.html",
             "isActive": false,
-            "text": "OrganizationEdge",
+            "text": "OrganizationEdge"
           },
           {
             "href": "/organizationinvitation.doc.html",
             "isActive": false,
-            "text": "OrganizationInvitation",
+            "text": "OrganizationInvitation"
           },
           {
             "href": "/organizationinvitationconnection.doc.html",
             "isActive": false,
-            "text": "OrganizationInvitationConnection",
+            "text": "OrganizationInvitationConnection"
           },
           {
             "href": "/organizationinvitationedge.doc.html",
             "isActive": false,
-            "text": "OrganizationInvitationEdge",
+            "text": "OrganizationInvitationEdge"
           },
           {
             "href": "/pageinfo.doc.html",
             "isActive": false,
-            "text": "PageInfo",
+            "text": "PageInfo"
           },
           {
             "href": "/project.doc.html",
             "isActive": false,
-            "text": "Project",
+            "text": "Project"
           },
           {
             "href": "/projectcard.doc.html",
             "isActive": false,
-            "text": "ProjectCard",
+            "text": "ProjectCard"
           },
           {
             "href": "/projectcardconnection.doc.html",
             "isActive": false,
-            "text": "ProjectCardConnection",
+            "text": "ProjectCardConnection"
           },
           {
             "href": "/projectcardedge.doc.html",
             "isActive": false,
-            "text": "ProjectCardEdge",
+            "text": "ProjectCardEdge"
           },
           {
             "href": "/projectcolumn.doc.html",
             "isActive": false,
-            "text": "ProjectColumn",
+            "text": "ProjectColumn"
           },
           {
             "href": "/projectcolumnconnection.doc.html",
             "isActive": false,
-            "text": "ProjectColumnConnection",
+            "text": "ProjectColumnConnection"
           },
           {
             "href": "/projectcolumnedge.doc.html",
             "isActive": false,
-            "text": "ProjectColumnEdge",
+            "text": "ProjectColumnEdge"
           },
           {
             "href": "/projectconnection.doc.html",
             "isActive": false,
-            "text": "ProjectConnection",
+            "text": "ProjectConnection"
           },
           {
             "href": "/projectedge.doc.html",
             "isActive": false,
-            "text": "ProjectEdge",
+            "text": "ProjectEdge"
           },
           {
             "href": "/protectedbranch.doc.html",
             "isActive": false,
-            "text": "ProtectedBranch",
+            "text": "ProtectedBranch"
           },
           {
             "href": "/protectedbranchconnection.doc.html",
             "isActive": false,
-            "text": "ProtectedBranchConnection",
+            "text": "ProtectedBranchConnection"
           },
           {
             "href": "/protectedbranchedge.doc.html",
             "isActive": false,
-            "text": "ProtectedBranchEdge",
+            "text": "ProtectedBranchEdge"
           },
           {
             "href": "/pullrequest.doc.html",
             "isActive": false,
-            "text": "PullRequest",
+            "text": "PullRequest"
           },
           {
             "href": "/pullrequestconnection.doc.html",
             "isActive": false,
-            "text": "PullRequestConnection",
+            "text": "PullRequestConnection"
           },
           {
             "href": "/pullrequestedge.doc.html",
             "isActive": false,
-            "text": "PullRequestEdge",
+            "text": "PullRequestEdge"
           },
           {
             "href": "/pullrequestreview.doc.html",
             "isActive": false,
-            "text": "PullRequestReview",
+            "text": "PullRequestReview"
           },
           {
             "href": "/pullrequestreviewcomment.doc.html",
             "isActive": false,
-            "text": "PullRequestReviewComment",
+            "text": "PullRequestReviewComment"
           },
           {
             "href": "/pullrequestreviewcommentconnection.doc.html",
             "isActive": false,
-            "text": "PullRequestReviewCommentConnection",
+            "text": "PullRequestReviewCommentConnection"
           },
           {
             "href": "/pullrequestreviewcommentedge.doc.html",
             "isActive": false,
-            "text": "PullRequestReviewCommentEdge",
+            "text": "PullRequestReviewCommentEdge"
           },
           {
             "href": "/pullrequestreviewconnection.doc.html",
             "isActive": false,
-            "text": "PullRequestReviewConnection",
+            "text": "PullRequestReviewConnection"
           },
           {
             "href": "/pullrequestreviewedge.doc.html",
             "isActive": false,
-            "text": "PullRequestReviewEdge",
+            "text": "PullRequestReviewEdge"
           },
           {
             "href": "/pullrequestreviewthread.doc.html",
             "isActive": false,
-            "text": "PullRequestReviewThread",
+            "text": "PullRequestReviewThread"
           },
           {
             "href": "/reactinguserconnection.doc.html",
             "isActive": false,
-            "text": "ReactingUserConnection",
+            "text": "ReactingUserConnection"
           },
           {
             "href": "/reactinguseredge.doc.html",
             "isActive": false,
-            "text": "ReactingUserEdge",
+            "text": "ReactingUserEdge"
           },
           {
             "href": "/reaction.doc.html",
             "isActive": false,
-            "text": "Reaction",
+            "text": "Reaction"
           },
           {
             "href": "/reactionconnection.doc.html",
             "isActive": false,
-            "text": "ReactionConnection",
+            "text": "ReactionConnection"
           },
           {
             "href": "/reactionedge.doc.html",
             "isActive": false,
-            "text": "ReactionEdge",
+            "text": "ReactionEdge"
           },
           {
             "href": "/reactiongroup.doc.html",
             "isActive": false,
-            "text": "ReactionGroup",
+            "text": "ReactionGroup"
           },
           {
             "href": "/ref.doc.html",
             "isActive": false,
-            "text": "Ref",
+            "text": "Ref"
           },
           {
             "href": "/refconnection.doc.html",
             "isActive": false,
-            "text": "RefConnection",
+            "text": "RefConnection"
           },
           {
             "href": "/refedge.doc.html",
             "isActive": false,
-            "text": "RefEdge",
+            "text": "RefEdge"
           },
           {
             "href": "/referencedevent.doc.html",
             "isActive": false,
-            "text": "ReferencedEvent",
+            "text": "ReferencedEvent"
           },
           {
             "href": "/release.doc.html",
             "isActive": false,
-            "text": "Release",
+            "text": "Release"
           },
           {
             "href": "/releaseasset.doc.html",
             "isActive": false,
-            "text": "ReleaseAsset",
+            "text": "ReleaseAsset"
           },
           {
             "href": "/releaseassetconnection.doc.html",
             "isActive": false,
-            "text": "ReleaseAssetConnection",
+            "text": "ReleaseAssetConnection"
           },
           {
             "href": "/releaseassetedge.doc.html",
             "isActive": false,
-            "text": "ReleaseAssetEdge",
+            "text": "ReleaseAssetEdge"
           },
           {
             "href": "/releaseconnection.doc.html",
             "isActive": false,
-            "text": "ReleaseConnection",
+            "text": "ReleaseConnection"
           },
           {
             "href": "/releaseedge.doc.html",
             "isActive": false,
-            "text": "ReleaseEdge",
+            "text": "ReleaseEdge"
           },
           {
             "href": "/removeoutsidecollaboratorpayload.doc.html",
             "isActive": false,
-            "text": "RemoveOutsideCollaboratorPayload",
+            "text": "RemoveOutsideCollaboratorPayload"
           },
           {
             "href": "/removereactionpayload.doc.html",
             "isActive": false,
-            "text": "RemoveReactionPayload",
+            "text": "RemoveReactionPayload"
           },
           {
             "href": "/renamedevent.doc.html",
             "isActive": false,
-            "text": "RenamedEvent",
+            "text": "RenamedEvent"
           },
           {
             "href": "/reopenedevent.doc.html",
             "isActive": false,
-            "text": "ReopenedEvent",
+            "text": "ReopenedEvent"
           },
           {
             "href": "/repository.doc.html",
             "isActive": false,
-            "text": "Repository",
+            "text": "Repository"
           },
           {
             "href": "/repositoryconnection.doc.html",
             "isActive": false,
-            "text": "RepositoryConnection",
+            "text": "RepositoryConnection"
           },
           {
             "href": "/repositoryedge.doc.html",
             "isActive": false,
-            "text": "RepositoryEdge",
+            "text": "RepositoryEdge"
           },
           {
             "href": "/repositoryinvitation.doc.html",
             "isActive": false,
-            "text": "RepositoryInvitation",
+            "text": "RepositoryInvitation"
           },
           {
             "href": "/repositoryinvitationrepository.doc.html",
             "isActive": false,
-            "text": "RepositoryInvitationRepository",
+            "text": "RepositoryInvitationRepository"
           },
           {
             "href": "/requestreviewspayload.doc.html",
             "isActive": false,
-            "text": "RequestReviewsPayload",
+            "text": "RequestReviewsPayload"
           },
           {
             "href": "/reviewdismissalallowance.doc.html",
             "isActive": false,
-            "text": "ReviewDismissalAllowance",
+            "text": "ReviewDismissalAllowance"
           },
           {
             "href": "/reviewdismissalallowanceconnection.doc.html",
             "isActive": false,
-            "text": "ReviewDismissalAllowanceConnection",
+            "text": "ReviewDismissalAllowanceConnection"
           },
           {
             "href": "/reviewdismissalallowanceedge.doc.html",
             "isActive": false,
-            "text": "ReviewDismissalAllowanceEdge",
+            "text": "ReviewDismissalAllowanceEdge"
           },
           {
             "href": "/reviewdismissedevent.doc.html",
             "isActive": false,
-            "text": "ReviewDismissedEvent",
+            "text": "ReviewDismissedEvent"
           },
           {
             "href": "/reviewrequest.doc.html",
             "isActive": false,
-            "text": "ReviewRequest",
+            "text": "ReviewRequest"
           },
           {
             "href": "/reviewrequestconnection.doc.html",
             "isActive": false,
-            "text": "ReviewRequestConnection",
+            "text": "ReviewRequestConnection"
           },
           {
             "href": "/reviewrequestedevent.doc.html",
             "isActive": false,
-            "text": "ReviewRequestedEvent",
+            "text": "ReviewRequestedEvent"
           },
           {
             "href": "/reviewrequestedge.doc.html",
             "isActive": false,
-            "text": "ReviewRequestEdge",
+            "text": "ReviewRequestEdge"
           },
           {
             "href": "/reviewrequestremovedevent.doc.html",
             "isActive": false,
-            "text": "ReviewRequestRemovedEvent",
+            "text": "ReviewRequestRemovedEvent"
           },
           {
             "href": "/searchresultitemconnection.doc.html",
             "isActive": false,
-            "text": "SearchResultItemConnection",
+            "text": "SearchResultItemConnection"
           },
           {
             "href": "/searchresultitemedge.doc.html",
             "isActive": false,
-            "text": "SearchResultItemEdge",
+            "text": "SearchResultItemEdge"
           },
           {
             "href": "/smimesignature.doc.html",
             "isActive": false,
-            "text": "SmimeSignature",
+            "text": "SmimeSignature"
           },
           {
             "href": "/stargazerconnection.doc.html",
             "isActive": false,
-            "text": "StargazerConnection",
+            "text": "StargazerConnection"
           },
           {
             "href": "/stargazeredge.doc.html",
             "isActive": false,
-            "text": "StargazerEdge",
+            "text": "StargazerEdge"
           },
           {
             "href": "/starredrepositoryconnection.doc.html",
             "isActive": false,
-            "text": "StarredRepositoryConnection",
+            "text": "StarredRepositoryConnection"
           },
           {
             "href": "/starredrepositoryedge.doc.html",
             "isActive": false,
-            "text": "StarredRepositoryEdge",
+            "text": "StarredRepositoryEdge"
           },
           {
             "href": "/status.doc.html",
             "isActive": false,
-            "text": "Status",
+            "text": "Status"
           },
           {
             "href": "/statuscontext.doc.html",
             "isActive": false,
-            "text": "StatusContext",
+            "text": "StatusContext"
           },
           {
             "href": "/submitpullrequestreviewpayload.doc.html",
             "isActive": false,
-            "text": "SubmitPullRequestReviewPayload",
+            "text": "SubmitPullRequestReviewPayload"
           },
           {
             "href": "/subscribedevent.doc.html",
             "isActive": false,
-            "text": "SubscribedEvent",
+            "text": "SubscribedEvent"
           },
           {
             "href": "/tag.doc.html",
             "isActive": false,
-            "text": "Tag",
+            "text": "Tag"
           },
           {
             "href": "/team.doc.html",
             "isActive": false,
-            "text": "Team",
+            "text": "Team"
           },
           {
             "href": "/teamconnection.doc.html",
             "isActive": false,
-            "text": "TeamConnection",
+            "text": "TeamConnection"
           },
           {
             "href": "/teamedge.doc.html",
             "isActive": false,
-            "text": "TeamEdge",
+            "text": "TeamEdge"
           },
           {
             "href": "/tree.doc.html",
             "isActive": false,
-            "text": "Tree",
+            "text": "Tree"
           },
           {
             "href": "/treeentry.doc.html",
             "isActive": false,
-            "text": "TreeEntry",
+            "text": "TreeEntry"
           },
           {
             "href": "/unassignedevent.doc.html",
             "isActive": false,
-            "text": "UnassignedEvent",
+            "text": "UnassignedEvent"
           },
           {
             "href": "/unknownsignature.doc.html",
             "isActive": false,
-            "text": "UnknownSignature",
+            "text": "UnknownSignature"
           },
           {
             "href": "/unlabeledevent.doc.html",
             "isActive": false,
-            "text": "UnlabeledEvent",
+            "text": "UnlabeledEvent"
           },
           {
             "href": "/unlockedevent.doc.html",
             "isActive": false,
-            "text": "UnlockedEvent",
+            "text": "UnlockedEvent"
           },
           {
             "href": "/unsubscribedevent.doc.html",
             "isActive": false,
-            "text": "UnsubscribedEvent",
+            "text": "UnsubscribedEvent"
           },
           {
             "href": "/updateprojectcardpayload.doc.html",
             "isActive": false,
-            "text": "UpdateProjectCardPayload",
+            "text": "UpdateProjectCardPayload"
           },
           {
             "href": "/updateprojectcolumnpayload.doc.html",
             "isActive": false,
-            "text": "UpdateProjectColumnPayload",
+            "text": "UpdateProjectColumnPayload"
           },
           {
             "href": "/updateprojectpayload.doc.html",
             "isActive": false,
-            "text": "UpdateProjectPayload",
+            "text": "UpdateProjectPayload"
           },
           {
             "href": "/updatepullrequestreviewcommentpayload.doc.html",
             "isActive": false,
-            "text": "UpdatePullRequestReviewCommentPayload",
+            "text": "UpdatePullRequestReviewCommentPayload"
           },
           {
             "href": "/updatepullrequestreviewpayload.doc.html",
             "isActive": false,
-            "text": "UpdatePullRequestReviewPayload",
+            "text": "UpdatePullRequestReviewPayload"
           },
           {
             "href": "/updatesubscriptionpayload.doc.html",
             "isActive": false,
-            "text": "UpdateSubscriptionPayload",
+            "text": "UpdateSubscriptionPayload"
           },
           {
             "href": "/user.doc.html",
             "isActive": false,
-            "text": "User",
+            "text": "User"
           },
           {
             "href": "/userconnection.doc.html",
             "isActive": false,
-            "text": "UserConnection",
+            "text": "UserConnection"
           },
           {
             "href": "/useredge.doc.html",
             "isActive": false,
-            "text": "UserEdge",
+            "text": "UserEdge"
           },
           {
             "href": "/directive.spec.html",
             "isActive": false,
-            "text": "__Directive",
+            "text": "__Directive"
           },
           {
             "href": "/enumvalue.spec.html",
             "isActive": false,
-            "text": "__EnumValue",
+            "text": "__EnumValue"
           },
           {
             "href": "/field.spec.html",
             "isActive": false,
-            "text": "__Field",
+            "text": "__Field"
           },
           {
             "href": "/inputvalue.spec.html",
             "isActive": false,
-            "text": "__InputValue",
+            "text": "__InputValue"
           },
           {
             "href": "/schema.spec.html",
             "isActive": false,
-            "text": "__Schema",
+            "text": "__Schema"
           },
           {
             "href": "/type.spec.html",
             "isActive": false,
-            "text": "__Type",
-          },
+            "text": "__Type"
+          }
         ]
       }
     ]);

@@ -6,8 +6,10 @@ import {
   Plugin
 } from "../lib/utility";
 
-export default class NavigationObjects extends Plugin
-  implements PluginInterface {
+export default class NavigationObjects
+  extends Plugin
+  implements PluginInterface
+{
   getTypes(buildForType: string): NavigationItemInterface[] {
     const obj = this.document.types.filter(type => {
       return (
